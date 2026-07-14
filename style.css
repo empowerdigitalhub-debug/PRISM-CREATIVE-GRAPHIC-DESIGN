@@ -1,0 +1,367 @@
+
+/* ===================================
+   Prism Creative
+   Modern Agency Landing Page
+=================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    line-height:1.7;
+    background:#f8fafc;
+    color:#333;
+}
+
+/* Links */
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+/* Header */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#e6a10b;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h1{
+    color:#26272b;
+    font-size:2rem;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#3ab4ed;
+}
+
+/* Hero */
+
+#hero{
+    min-height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 10%;
+    background:linear-gradient(135deg,#3a3403,#0b2329,#9333EA);
+    color:#fff;
+}
+
+#hero h2{
+    font-size:4rem;
+    margin-bottom:20px;
+    font-weight:800;
+}
+
+#hero p{
+    max-width:700px;
+    font-size:1.2rem;
+    margin-bottom:40px;
+}
+
+#hero a{
+    display:inline-block;
+    margin:10px;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.4s;
+}
+
+#hero a:first-of-type{
+    background:#1a3150;
+    color:#ddaf1a;
+}
+
+#hero a:last-of-type{
+    border:2px solid rgb(214, 185, 22);
+}
+
+#hero a:hover{
+    transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+    padding:90px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#e7ae10;
+}
+
+/* About */
+
+#about p{
+    max-width:900px;
+    margin:20px auto;
+    text-align:center;
+    font-size:1.05rem;
+}
+
+/* Services */
+
+#services{
+    background:rgb(172, 143, 13);
+}
+
+#services article{
+    background:#c7bb10;
+    padding:35px;
+    margin:25px 0;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+#services article:hover{
+    transform:translateY(-10px);
+}
+
+#services h3{
+    color:#413f24dc;
+    margin-bottom:15px;
+}
+
+/* Portfolio */
+
+#portfolio{
+    background:#8a6223;
+}
+
+#portfolio article{
+    background:rgb(170, 124, 26);
+    padding:30px;
+    margin-bottom:25px;
+    border-left:6px solid #7C3AED;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+}
+
+/* Why Us */
+
+#why-us ul{
+    max-width:600px;
+    margin:auto;
+}
+
+#why-us li{
+    background:rgb(184, 138, 21);
+    margin:15px 0;
+    padding:18px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+/* Testimonials */
+
+#testimonials{
+    text-align:center;
+    background:rgb(138, 130, 23);
+}
+
+blockquote{
+    font-size:1.3rem;
+    font-style:italic;
+    max-width:800px;
+    margin:auto;
+    color:#555;
+}
+
+blockquote::before{
+    content:"“";
+    font-size:4rem;
+    color:#c79b0c;
+}
+
+#testimonials p{
+    margin-top:20px;
+    font-weight:600;
+}
+
+/* CTA */
+
+#cta{
+    background:linear-gradient(135deg,#5a490f,#7C3AED);
+    color:white;
+    text-align:center;
+}
+
+#cta h2{
+    color:white;
+}
+
+#cta p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:40px;
+}
+
+#cta a{
+    display:inline-block;
+    background:white;
+    color:#5B21B6;
+    padding:15px 40px;
+    border-radius:40px;
+    font-weight:700;
+    transition:.4s;
+}
+
+#cta a:hover{
+    transform:scale(1.08);
+}
+
+/* Contact */
+
+#contact{
+    background:#ac6c18;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+label{
+    font-weight:600;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-top:8px;
+    border:1px solid #9b8211;
+    border-radius:8px;
+    font-family:inherit;
+    outline:none;
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#7C3AED;
+}
+
+button{
+    background:#7C3AED;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:1rem;
+    transition:.4s;
+}
+
+button:hover{
+    background:#5B21B6;
+}
+
+/* Footer */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+footer nav{
+    margin-top:15px;
+}
+
+footer nav a{
+    color:#d1d5db;
+    margin:0 10px;
+}
+
+footer nav a:hover{
+    color:white;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+#hero h2{
+    font-size:2.8rem;
+}
+
+section{
+    padding:70px 7%;
+}
+
+}
+
+@media(max-width:600px){
+
+#hero h2{
+    font-size:2.2rem;
+}
+
+#hero p{
+    font-size:1rem;
+}
+
+section h2{
+    font-size:2rem;
+}
+
+nav ul{
+    gap:15px;
+}
+
+}
